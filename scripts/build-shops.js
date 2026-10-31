@@ -121,6 +121,14 @@ function renderFooter() {
 
 // ---------- ジョブHTML生成 ----------
 
+// 応募フォームへのリンク（店舗と応募区分を選んだ状態で開く）
+function entryUrlFor(job, shopId) {
+  // 職種→応募区分マッピング
+  const categoryMap = { fulltime: '中途・キャリア採用', parttime: 'アルバイト・パート', contract: '中途・キャリア採用' };
+  const category = encodeURIComponent(categoryMap[job.type] || '');
+  return `../index.html?shop=${escapeHtml(shopId)}&category=${category}#application-form-wrap`;
+}
+
 function renderJob(job, shopId) {
   const benefits = job.benefits.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n');
   const requirements = job.requirements
@@ -128,10 +136,7 @@ function renderJob(job, shopId) {
         .map((r) => `<li>${escapeHtml(r)}</li>`)
         .join('')}</ul></dd>`
     : '';
-  // 職種→応募区分マッピング
-  const categoryMap = { fulltime: '中途・キャリア採用', parttime: 'アルバイト・パート', contract: '中途・キャリア採用' };
-  const category = encodeURIComponent(categoryMap[job.type] || '');
-  const entryUrl = `../index.html?shop=${escapeHtml(shopId)}&category=${category}#application-form-wrap`;
+  const entryUrl = entryUrlFor(job, shopId);
   // recruiting: false の場合は募集休止表示
   const isRecruiting = job.recruiting !== false;
   const entryButton = isRecruiting
@@ -165,6 +170,21 @@ function renderShopPage(shop, brands) {
   const appealHtml = shop.appeal
     .map((a) => `<li>${escapeHtml(a)}</li>`)
     .join('\n');
+
+  // 1画面目に募集の要点と応募ボタンを出す（広告から来た人がスクロールせずに応募できるように・2026-10-31）
+  const heroJob = shop.jobs.find((j) => j.type !== 'fulltime' && j.recruiting !== false);
+  const heroRecruitHtml = heroJob
+    ? `
+        <div class="shop-hero__recruit">
+          <p class="shop-hero__recruit-label">${escapeHtml(formatJobType(heroJob.type))}募集中</p>
+          <ul class="shop-hero__recruit-points">
+            <li>${escapeHtml(formatSalary(heroJob.salary))}</li>
+            <li>${escapeHtml(heroJob.hours)}</li>
+          </ul>
+          <a href="${entryUrlFor(heroJob, shop.id)}" class="shop-hero__entry">この店舗に応募する →</a>
+          <a href="#jobs" class="shop-hero__more">募集要項を見る</a>
+        </div>`
+    : '';
 
   // ヒーロー背景: 実写真がある場合は暗いオーバーレイ付きで適用、無ければCSS既定のグラデ
   const hasHeroPhoto = shop.images.hero && !shop.images.hero.includes('placeholder');
@@ -225,7 +245,7 @@ ${renderHeader('detail')}
       <div class="shop-hero__inner">
         <div class="shop-brand-badge">${escapeHtml(brand.label)}</div>
         <h1 class="shop-title">${escapeHtml(shop.name)}</h1>
-        <p class="shop-tagline">${escapeHtml(brand.tagline || '')}</p>
+        <p class="shop-tagline">${escapeHtml(brand.tagline || '')}</p>${heroRecruitHtml}
       </div>
     </section>
 

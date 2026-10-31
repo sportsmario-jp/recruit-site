@@ -421,6 +421,66 @@
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
+/* 1画面目の募集の要点と応募ボタン */
+.shop-hero__recruit {
+  max-width: 480px;
+  margin: 28px auto 0;
+  padding: 20px 20px 14px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #111;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.shop-hero__recruit-label {
+  margin: 0 0 8px;
+  color: var(--brand-color, #00c853);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.shop-hero__recruit-points {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  line-height: 1.5;
+}
+
+.shop-hero__recruit-points li:first-child {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.shop-hero__recruit-points li + li {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.shop-hero__entry {
+  display: block;
+  background: #00c853;
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 20px;
+  border-radius: 30px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.shop-hero__entry:hover {
+  background: #00a844;
+}
+
+.shop-hero__more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #555;
+  font-size: 0.85rem;
+}
+
 .shop-info {
   padding: 80px 24px;
   background: #fafafa;
@@ -781,6 +841,25 @@
 
 /* ---------- レスポンシブ ---------- */
 @media (max-width: 768px) {
+  /* スマホでも応募ボタンが1画面目に入るよう、ヒーローの余白と見出しを詰める */
+  .shop-hero {
+    padding: 88px 16px 28px;
+  }
+  .shop-brand-badge {
+    margin-bottom: 12px;
+    padding: 6px 16px;
+  }
+  .shop-title {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+  }
+  .shop-tagline {
+    font-size: 0.95rem;
+  }
+  .shop-hero__recruit {
+    margin-top: 18px;
+    padding: 16px 16px 12px;
+  }
   .shop-meta dl,
   .job-details {
     grid-template-columns: 1fr;
