@@ -229,6 +229,16 @@
   background: #1976d2;
 }
 
+.grad-seminar__closed {
+  display: inline-block;
+  background: #eceff1;
+  color: #555;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 30px;
+  margin: 0;
+}
+
 @media (max-width: 768px) {
   .grad-seminar {
     grid-template-columns: 1fr;

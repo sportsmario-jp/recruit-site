@@ -97,8 +97,11 @@
   const EXCLUDED_SEMINAR_DATES = [
     '2026-06-10', // 担当者予定あり
   ];
+  // 説明会の予約の受付。2027年4月入社の説明会は終了し、2028年4月入社の説明会は2027年3月から（2026-10-31 決定）。
+  // 再開するときは true にし、index.html の説明会欄（select の disabled と文言）・graduate.html の案内・下の cutoff を直す。
+  const SEMINAR_BOOKING_OPEN = false;
   const seminarSelect = document.getElementById('app-seminarDate');
-  if (seminarSelect) {
+  if (seminarSelect && SEMINAR_BOOKING_OPEN) {
     const today = new Date();
     today.setHours(0, 0, 0, 0); // 日付単位で比較するため時刻リセット
     // 今日含めず次の水曜日までの日数（今日が水曜なら 7、それ以外は 1〜6）
