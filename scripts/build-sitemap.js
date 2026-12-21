@@ -19,6 +19,7 @@ const shopsData = JSON.parse(
 
 const staticUrls = [
   { loc: '/',                  changefreq: 'weekly',  priority: '1.0' },
+  { loc: '/part.html',         changefreq: 'weekly',  priority: '0.9' },
   { loc: '/graduate.html',     changefreq: 'monthly', priority: '0.9' },
   { loc: '/interview-01.html', changefreq: 'monthly', priority: '0.7' },
   { loc: '/interview-02.html', changefreq: 'monthly', priority: '0.7' },
