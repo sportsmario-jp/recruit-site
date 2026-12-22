@@ -40,7 +40,10 @@ recruit.sportsmario.co.jp に反映
 | ファイル | 用途 |
 |---|---|
 | `data/shops.json` | 全店舗情報・募集ポジション（最頻出編集） |
-| `index.html` | TOPページ |
+| `index.html` | TOPページ（2026-12-22 に作り直し。css/top.css・js/top.js） |
+| `pay.html` / `smsa.html` | 給与と評価／SMSA（css/top-sub.css） |
+| `part.html` | アルバイト・パートのページ |
+| `js/meta-pixel.js` | Meta（インスタ広告）の計測 |
 | `graduate.html` | 新卒採用ページ |
 | `interview-01-03.html` | スタッフインタビュー |
 | `shops/*.html` | 店舗詳細ページ（自動生成、直接編集しない） |

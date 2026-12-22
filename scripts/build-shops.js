@@ -80,14 +80,12 @@ function renderHeader(currentPage) {
       </a>
       <nav class="global-nav" id="globalNav">
         <ul class="nav-list">
-          <li><a href="../index.html#numbers">NUMBERS<span class="nav-sub">数字で見る</span></a></li>
-          <li><a href="../index.html#vision">VISION<span class="nav-sub">ビジョン</span></a></li>
-          <li><a href="../index.html#reward">REWARD<span class="nav-sub">報酬制度</span></a></li>
-          <li><a href="../index.html#fff">FFF<span class="nav-sub">働く楽しさ</span></a></li>
-          <li><a href="../index.html#smsa">SMSA<span class="nav-sub">インフルエンサー</span></a></li>
-          <li><a href="../index.html#career">CAREER<span class="nav-sub">キャリア</span></a></li>
-          <li><a href="../index.html#work">WORK<span class="nav-sub">仕事内容</span></a></li>
-          <li><a href="../index.html#people">PEOPLE<span class="nav-sub">社員紹介</span></a></li>
+          <li><a href="../index.html#people">PEOPLE<span class="nav-sub">働く人</span></a></li>
+          <li><a href="../index.html#jobs">WORK<span class="nav-sub">仕事内容</span></a></li>
+          <li><a href="../pay.html">REWARD<span class="nav-sub">給与と評価</span></a></li>
+          <li><a href="../pay.html#career">CAREER<span class="nav-sub">キャリア</span></a></li>
+          <li><a href="../smsa.html">SMSA<span class="nav-sub">インフルエンサー</span></a></li>
+          <li><a href="../index.html#next">VISION<span class="nav-sub">これから</span></a></li>
           <li><a href="../part.html">PART-TIME<span class="nav-sub">アルバイト</span></a></li>
           <li><a href="index.html"${currentPage === 'list' ? ' class="nav-current"' : ''}>SHOPS<span class="nav-sub">募集店舗</span></a></li>
           <li><a href="../index.html#entry" class="nav-cta">ENTRY</a></li>

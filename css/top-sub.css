@@ -1,0 +1,24 @@
+/* 「給与と評価」「SMSA」のページ。中身は前のトップから移したもの。
+   黒地・グラデーション・角丸・影を外し、紙の地と黒い罫線にそろえる。 */
+main>.section{background:none!important;padding:64px 0!important}
+main .container{padding:0;max-width:none}
+main .section *,main .section *::before,main .section *::after{border-radius:0!important;box-shadow:none!important;text-shadow:none!important;font-family:var(--jp);opacity:1!important}
+main .section *:not(img){background:none!important;color:var(--ink)!important;-webkit-text-fill-color:currentColor!important}
+main .section-en{display:none}
+main .section-header,main .section-title,main .section-lead,main .section-desc{text-align:left!important}
+main .section .eff-bar,main .section .bar-fill{background:var(--lime)!important;border:2px solid var(--ink)!important}
+main .section .rank-tier,main .section .allowance-card,main .section .sim-card,main .section .profit-card,main .section .persona-card,main .section .fff-pillar,main .section .axis-body{border-color:var(--ink)!important}
+main .section .rank-tier{border:0!important;border-bottom:1px solid var(--ink)!important;margin:0!important;width:100%!important;max-width:none!important}
+main .section .allowance-card,main .section .sim-card,main .section .profit-card{border:2px solid var(--ink)!important;background:#fff!important}
+main .section .persona-card{border:0!important;border-top:2px solid var(--ink)!important}
+main .section .influencer-box{border:0!important;padding:0!important}
+main .section .btn{background:var(--lime)!important;border:2px solid var(--ink)!important;font-weight:900}
+main .inf-phone-area,main .inf-formula-compact,main .eff-arrow,main .fff-dot,main .persona-avatar,main .persona-emoji,main .fff-step-icon,main .inf-benefit-icon,main .pillar-icon,main .fff-pillar-icon{display:none!important}
+main .inf-visual-layout{display:block!important}
+main .section *::before,main .section *::after{color:var(--ink)!important}
+main .section .bar-fill{flex-shrink:0}
+main .section .bar-fill{transition:height .9s cubic-bezier(.2,.8,.25,1)!important}
+main .section .eff-bar{transition:width .9s cubic-bezier(.2,.8,.25,1)!important}
+main .section .is-wait .bar-fill{height:0!important;visibility:hidden;transition:none!important}
+main .section .is-wait .eff-bar{width:0!important;visibility:hidden;transition:none!important}
+@media (max-width:820px){main .section .bar-amount{font-size:14px;white-space:nowrap}main .section .bar-amount small{font-size:10px}main .baseup-chart{padding:0;gap:10px}}
