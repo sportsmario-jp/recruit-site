@@ -219,6 +219,8 @@
         // GTM: エントリーフォーム送信成功イベント（コンバージョン計測用）
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ 'event': 'entry_form_success' });
+        // Meta: 応募の完了（応募区分だけを送る。氏名・連絡先は送らない）
+        if (window.fbq) window.fbq('track', 'SubmitApplication', { content_category: payload.category || '' });
 
         showStatus('success', CONFIG.SUCCESS_MESSAGE || '応募を受け付けました。');
         form.reset();

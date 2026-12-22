@@ -210,6 +210,7 @@ function renderShopPage(shop, brands) {
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-PQPSNWBC');</script>
   <!-- End Google Tag Manager -->
+  <script src="../js/meta-pixel.js"></script>
 
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
@@ -442,6 +443,7 @@ function renderShopsIndex(shops, brands, nonStorePositions = []) {
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-PQPSNWBC');</script>
   <!-- End Google Tag Manager -->
+  <script src="../js/meta-pixel.js"></script>
 
   <title>店舗一覧 | 採用情報 | スポーツマリオ</title>
   <meta name="description" content="スポーツマリオの募集店舗一覧。STAND ON、RUN & FITNESS、BASEBALL MARIO、MARIO SELECTなど、各店舗の募集要項をご確認いただけます。">
